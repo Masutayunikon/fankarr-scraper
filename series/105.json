@@ -681,6 +681,19 @@
           "pub_date": "2026-12-04 09:39",
           "seeders": 5,
           "fankai": true
+        },
+        {
+          "nyaa_id": 2193533,
+          "nyaa_url": "https://nyaa.si/view/2193533",
+          "title": "[Tenma] Major Henshū - Seasons 5 - 1080p.AV1[Multiple Subtitle] [ENG][FRE-ADN][FRE-FANSUB]",
+          "torrent_name": "Major Henshū",
+          "torrent_url": "https://nyaa.si/download/2193533.torrent",
+          "magnet": "magnet:?xt=urn:btih:2d15303aebb228475ac23fc0a257899cd60899d5&dn=%5BTenma%5D%20Major%20Hensh%C5%AB%20-%20Seasons%205%20-%201080p.AV1%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BFRE-ADN%5D%5BFRE-FANSUB%5D&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+          "infohash": "2d15303aebb228475ac23fc0a257899cd60899d5",
+          "size": "3.4 GiB",
+          "pub_date": "2026-12-04 21:11",
+          "seeders": 6,
+          "fankai": true
         }
       ],
       "episodes": [
@@ -698,6 +711,14 @@
               "infohash": "13aa93526d2c8963876e1d0e1440cca1419318f8",
               "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.mkv",
               "file_index": 1,
+              "formatted_name": "Major Henshū.S05E22.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.nfo",
+              "original_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.mkv"
+            },
+            {
+              "infohash": "2d15303aebb228475ac23fc0a257899cd60899d5",
+              "path": "Major Henshū/[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.AV1.mkv",
+              "file_index": 5,
               "formatted_name": "Major Henshū.S05E22.VOSTFR.480p.x264-FANKAI",
               "nfo_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.nfo",
               "original_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.mkv"
@@ -721,6 +742,14 @@
               "formatted_name": "Major Henshū.S05E23.VOSTFR.480p.x264-FANKAI",
               "nfo_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.x264.nfo",
               "original_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.x264.mkv"
+            },
+            {
+              "infohash": "2d15303aebb228475ac23fc0a257899cd60899d5",
+              "path": "Major Henshū/[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.AV1.mkv",
+              "file_index": 1,
+              "formatted_name": "Major Henshū.S05E23.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.x264.nfo",
+              "original_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.x264.mkv"
             }
           ]
         },
@@ -738,6 +767,14 @@
               "infohash": "13aa93526d2c8963876e1d0e1440cca1419318f8",
               "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.mkv",
               "file_index": 3,
+              "formatted_name": "Major Henshū.S05E24.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.nfo",
+              "original_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.mkv"
+            },
+            {
+              "infohash": "2d15303aebb228475ac23fc0a257899cd60899d5",
+              "path": "Major Henshū/[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.AV1.mkv",
+              "file_index": 2,
               "formatted_name": "Major Henshū.S05E24.VOSTFR.480p.x264-FANKAI",
               "nfo_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.nfo",
               "original_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.mkv"
@@ -761,6 +798,14 @@
               "formatted_name": "Major Henshū.S05E25.VOSTFR.480p.x264-FANKAI",
               "nfo_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.x264.nfo",
               "original_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.x264.mkv"
+            },
+            {
+              "infohash": "2d15303aebb228475ac23fc0a257899cd60899d5",
+              "path": "Major Henshū/[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.AV1.mkv",
+              "file_index": 3,
+              "formatted_name": "Major Henshū.S05E25.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.x264.nfo",
+              "original_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.x264.mkv"
             }
           ]
         },
@@ -781,6 +826,14 @@
               "formatted_name": "Major Henshū.S05E26.VOSTFR.480p.x264-FANKAI",
               "nfo_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.x264.nfo",
               "original_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.x264.mkv"
+            },
+            {
+              "infohash": "2d15303aebb228475ac23fc0a257899cd60899d5",
+              "path": "Major Henshū/[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.AV1.mkv",
+              "file_index": 4,
+              "formatted_name": "Major Henshū.S05E26.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.x264.nfo",
+              "original_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.x264.mkv"
             }
           ]
         },
@@ -797,6 +850,14 @@
             {
               "infohash": "13aa93526d2c8963876e1d0e1440cca1419318f8",
               "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Major Henshū.S05E27.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.x264.nfo",
+              "original_filename": "[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.x264.mkv"
+            },
+            {
+              "infohash": "2d15303aebb228475ac23fc0a257899cd60899d5",
+              "path": "Major Henshū/[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.AV1.mkv",
               "file_index": 0,
               "formatted_name": "Major Henshū.S05E27.VOSTFR.480p.x264-FANKAI",
               "nfo_filename": "[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.x264.nfo",
