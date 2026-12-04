@@ -14326,7 +14326,7 @@
     ]
   },
   "112": {
-    "version": "1796046220.5481737",
+    "version": "1796334488.4241972",
     "seasons": [
       {
         "id": 268,
@@ -14538,7 +14538,7 @@
             "id": 1747,
             "episode_number": 21,
             "title": "Le monde de la mémoire perdue",
-            "aired": "",
+            "aired": "2026-12-03",
             "original_filename": "[Manny] Yu-Gi-Oh! Kaï 21 - Le monde de la mémoire perdue - 480p.MULTISUB.x264.mkv",
             "formatted_name": "Yu-Gi-Oh! Kaï.S04E21.VOSTFR.480p.x264-FANKAI",
             "nfo_filename": "[Manny] Yu-Gi-Oh! Kaï 21 - Le monde de la mémoire perdue - 480p.MULTISUB.x264.nfo"
@@ -14547,7 +14547,7 @@
             "id": 1744,
             "episode_number": 22,
             "title": "Le village de Kul Elna",
-            "aired": "",
+            "aired": "2026-12-03",
             "original_filename": "[Manny] Yu-Gi-Oh! Kaï 22 - Le village de Kul Elna - 480p.MULTISUB.x264.mkv",
             "formatted_name": "Yu-Gi-Oh! Kaï.S04E22.VOSTFR.480p.x264-FANKAI",
             "nfo_filename": "[Manny] Yu-Gi-Oh! Kaï 22 - Le village de Kul Elna - 480p.MULTISUB.x264.nfo"
@@ -14581,8 +14581,10 @@
       "95a462b6dd98d1ac587c76dd0b487cf766a2e3e6",
       "c2433d7f4709c260b743d30da63a033abfc24709",
       "c617ff390a080454019b9fca1b0fa02646a35325",
+      "d668d4833c131dec165808060d13f1ec49622e93",
       "d7dcc268a3c86e59badccbc1016bcb83b5d31107",
       "dd30798ab27fc80402e2a494274e7ef3ea5ba719",
+      "e8cfc708e2591a856f89d3c547e233323469dd3d",
       "f2aac38ca906d46c0c59b58585eec44b17ea60b5",
       "fd0c10cf381e74e3769f04e9abcf4eb8b7c80ecf"
     ]
@@ -14694,5 +14696,260 @@
     "infohashes": [
       "cc47dfbed7c7d7cc757cebf0e58871f51c806740"
     ]
+  },
+  "117": {
+    "version": "1796334488.1238055",
+    "seasons": [
+      {
+        "id": 291,
+        "season_number": 1,
+        "title": "Un premier jour tumultueux",
+        "episodes": [
+          {
+            "id": 1761,
+            "episode_number": 1,
+            "title": "La fin et le commencement",
+            "aired": "",
+            "original_filename": "[Roro] [VO] ReZero Kaï 01 - Une journée à la capitale.mkv",
+            "formatted_name": "Re Zero Henshū.S01E01.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 01 - La fin et le commencement - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      },
+      {
+        "id": 292,
+        "season_number": 2,
+        "title": "La semaine chaotique",
+        "episodes": [
+          {
+            "id": 1762,
+            "episode_number": 2,
+            "title": "Au loin, le matin promis",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 02 - Au loin, le matin promis - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S02E02.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 02 - Au loin, le matin promis - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1763,
+            "episode_number": 3,
+            "title": "Le sens du courage",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 03 - Le sens du courage - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S02E03.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 03 - Le sens du courage - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      },
+      {
+        "id": 293,
+        "season_number": 3,
+        "title": "Retour à la capitale royale",
+        "episodes": [
+          {
+            "id": 1768,
+            "episode_number": 4,
+            "title": "Retour à la capitale",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 04 - Retour à la capitale - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S03E04.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 04 - Retour à la capitale - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1765,
+            "episode_number": 5,
+            "title": "La maladie du désespoir",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 05 - La maladie du désespoir - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S03E05.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 05 - La maladie du désespoir - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1767,
+            "episode_number": 6,
+            "title": "Les désirs d'un porc",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 06 - Les désirs d'un porc - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S03E06.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 06 - Les désirs d'un porc - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1769,
+            "episode_number": 7,
+            "title": "Un pari contre le désespoir",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 07 - Un pari contre le désespoir - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S03E07.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 07 - Un pari contre le désespoir - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1764,
+            "episode_number": 8,
+            "title": "Diabolique paresse",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 08 - Diabolique paresse - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S03E08.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 08 - Diabolique paresse - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1766,
+            "episode_number": 9,
+            "title": "Une simple histoire",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 09 - Une simple histoire - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S03E09.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 09 - Une simple histoire - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      },
+      {
+        "id": 294,
+        "season_number": 4,
+        "title": "Le contrat éternel",
+        "episodes": [
+          {
+            "id": 1775,
+            "episode_number": 10,
+            "title": "En route vers le Sanctuaire",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 10 - En route vers le Sanctuaire - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S04E10.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 10 - En route vers le Sanctuaire - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1771,
+            "episode_number": 11,
+            "title": "Je t'aime je t'aime je t'aime je t'aime je t'aime",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 11 - Je t'aime je t'aime je t'aime je t'aime je t'aime - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S04E11.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 11 - Je t'aime je t'aime je t'aime je t'aime je t'aime - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1772,
+            "episode_number": 12,
+            "title": "Un cri vieux de quatre siècles",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 12 - Un cri vieux de quatre siècles - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S04E12.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 12 - Un cri vieux de quatre siècles - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1773,
+            "episode_number": 13,
+            "title": "Plan, hasard et chance de victoire",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 13 - Plan, hasard et chance de victoire - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S04E13.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 13 - Plan, hasard et chance de victoire - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1774,
+            "episode_number": 14,
+            "title": "Transformer un mensonge en souhait",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 14 - Transformer un mensonge en souhait - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S04E14.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 14 - Transformer un mensonge en souhait - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1770,
+            "episode_number": 15,
+            "title": "Choisis-moi",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 15 - Choisis-moi - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S04E15.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 15 - Choisis-moi - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      },
+      {
+        "id": 295,
+        "season_number": 5,
+        "title": "Les étoiles qui écrivent l'histoire",
+        "episodes": [
+          {
+            "id": 1780,
+            "episode_number": 16,
+            "title": "Priestella, la Ville des Écluses",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 16 - Priestella, la Ville des Écluses - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S05E16.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 16 - Priestella, la Ville des Écluses - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1777,
+            "episode_number": 17,
+            "title": "Résolution de glace et de feu",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 17 - Résolution de glace et de feu - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S05E17.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 17 - Résolution de glace et de feu - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1778,
+            "episode_number": 18,
+            "title": "Gestion de la défaite",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 18 - Gestion de la défaite - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S05E18.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 18 - Gestion de la défaite - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1779,
+            "episode_number": 19,
+            "title": "Signature d'un divorce",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 19 - Signature d'un divorce - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S05E19.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 19 - Signature d'un divorce - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1776,
+            "episode_number": 20,
+            "title": "L'éloge du guerrier",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 20 - L'éloge du guerrier - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S05E20.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 20 - L'éloge du guerrier - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      },
+      {
+        "id": 296,
+        "season_number": 6,
+        "title": "Le corridor des souvenirs",
+        "episodes": [
+          {
+            "id": 1781,
+            "episode_number": 21,
+            "title": "Le baptême de la Tour de Guet",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 21 - Le baptême de la Tour de Guet - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S06E21.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 21 - Le baptême de la Tour de Guet - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1783,
+            "episode_number": 22,
+            "title": "La Grande Bibliothèque des Pléiades",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 22 - La Grande Bibliothèque des Pléiades - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S06E22.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 22 - La Grande Bibliothèque des Pléiades - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1782,
+            "episode_number": 23,
+            "title": "Qui es-tu",
+            "aired": "",
+            "original_filename": "[Brazh] Re ZERO Henshū 23 - Qui es-tu - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Re Zero Henshū.S06E23.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "[Brazh] Re ZERO Henshū 23 - Qui es-tu - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      }
+    ],
+    "infohashes": []
   }
 }
