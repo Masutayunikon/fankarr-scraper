@@ -2111,5 +2111,41 @@
     "confidence": 0.99,
     "path": "Major Henshū/[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.AV1.mkv",
     "episodes": 27
+  },
+  "13aa93526d2c8963876e1d0e1440cca1419318f8:0:105": {
+    "episode_id": 1789,
+    "confidence": 1.0,
+    "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.x264.mkv",
+    "episodes": 27
+  },
+  "13aa93526d2c8963876e1d0e1440cca1419318f8:1:105": {
+    "episode_id": 1784,
+    "confidence": 1.0,
+    "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.mkv",
+    "episodes": 27
+  },
+  "13aa93526d2c8963876e1d0e1440cca1419318f8:2:105": {
+    "episode_id": 1788,
+    "confidence": 1.0,
+    "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.x264.mkv",
+    "episodes": 27
+  },
+  "13aa93526d2c8963876e1d0e1440cca1419318f8:3:105": {
+    "episode_id": 1785,
+    "confidence": 1.0,
+    "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.mkv",
+    "episodes": 27
+  },
+  "13aa93526d2c8963876e1d0e1440cca1419318f8:4:105": {
+    "episode_id": 1786,
+    "confidence": 1.0,
+    "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.x264.mkv",
+    "episodes": 27
+  },
+  "13aa93526d2c8963876e1d0e1440cca1419318f8:5:105": {
+    "episode_id": 1787,
+    "confidence": 1.0,
+    "path": "Major Henshū/Saison 5/[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.x264.mkv",
+    "episodes": 27
   }
 }
