@@ -566,7 +566,7 @@
     ]
   },
   "8": {
-    "version": "1790719202.990203",
+    "version": "1796581373.6195028",
     "seasons": [
       {
         "id": 211,
@@ -590,6 +590,15 @@
             "original_filename": "[Brazh] Boruto Kaï Spécial #2 - Le Chemin éclairé par la pleine lune - 1080p.MULTI.x264.mkv",
             "formatted_name": "Boruto Kaï.S00E02.MULTI.1080p.x264-FANKAI",
             "nfo_filename": "[Brazh] Boruto Kaï Spécial #2 - Le Chemin éclairé par la pleine lune - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1792,
+            "episode_number": 3,
+            "title": "L'Énigme du dessin des astres",
+            "aired": "2026-12-06",
+            "original_filename": "[Brazh] Boruto Kai Spécial #3 - L'Énigme du dessin des astres - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Boruto Kaï.S00E03.VOSTFR.HD.x264-FANKAI",
+            "nfo_filename": "[Brazh] Boruto Kai Spécial #3 - L'Énigme du dessin des astres - 1080p.MULTI.x264.nfo"
           }
         ]
       },
@@ -679,6 +688,7 @@
       "574bee404f7de8ec4777e23e11f176f037e910bb",
       "64fe7f0a83e21301bdff231f881d4596a5d1ff01",
       "680ac0786ef7ca13b9319797f8d78136e93c29a3",
+      "a358b0ccba2ef20cb137262b591b7bd39ad22319",
       "b4e9180c4b612d7e7512d581c661e19970b3dfcd",
       "bae666a8859d9c93eebb4100b5b66a6d4263c8cf",
       "c41a128014f6bd3ebaf995956b4fb0e685a1e4f0",
