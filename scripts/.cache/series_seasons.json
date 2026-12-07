@@ -566,12 +566,12 @@
     ]
   },
   "8": {
-    "version": "1796581373.6195028",
+    "version": "1796594673.2363274",
     "seasons": [
       {
         "id": 211,
         "season_number": 0,
-        "title": "Season 0",
+        "title": "Épisodes spéciaux",
         "episodes": [
           {
             "id": 1265,
@@ -597,7 +597,7 @@
             "title": "L'Énigme du dessin des astres",
             "aired": "2026-12-06",
             "original_filename": "[Brazh] Boruto Kai Spécial #3 - L'Énigme du dessin des astres - 1080p.MULTI.x264.mkv",
-            "formatted_name": "Boruto Kaï.S00E03.VOSTFR.HD.x264-FANKAI",
+            "formatted_name": "Boruto Kaï.S00E03.MULTI.1080p.x264-FANKAI",
             "nfo_filename": "[Brazh] Boruto Kai Spécial #3 - L'Énigme du dessin des astres - 1080p.MULTI.x264.nfo"
           }
         ]
@@ -13446,7 +13446,7 @@
     ]
   },
   "105": {
-    "version": "1796432407.3710542",
+    "version": "1796593835.0789933",
     "seasons": [
       {
         "id": 247,
@@ -13674,55 +13674,55 @@
             "id": 1784,
             "episode_number": 22,
             "title": "Amis d'Enfance",
-            "aired": "2026-12-05",
-            "original_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.AV1.mkv",
+            "aired": "2026-12-04",
+            "original_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.mkv",
             "formatted_name": "Major Henshū.S05E22.VOSTFR.1080p.x264-FANKAI",
-            "nfo_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.AV1.nfo"
+            "nfo_filename": "[Tenma] Major Henshū 22 - Amis d'Enfance - 1080p.MULTISUB.x264.nfo"
           },
           {
             "id": 1788,
             "episode_number": 23,
             "title": "Young Japan",
-            "aired": "2026-12-05",
-            "original_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.AV1.mkv",
+            "aired": "2026-12-04",
+            "original_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.x264.mkv",
             "formatted_name": "Major Henshū.S05E23.VOSTFR.1080p.x264-FANKAI",
-            "nfo_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.AV1.nfo"
+            "nfo_filename": "[Tenma] Major Henshū 23 - Young Japan - 1080p.MULTISUB.x264.nfo"
           },
           {
             "id": 1785,
             "episode_number": 24,
             "title": "Baseball World Cup",
-            "aired": "2026-12-05",
-            "original_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.AV1.mkv",
+            "aired": "2026-12-04",
+            "original_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.mkv",
             "formatted_name": "Major Henshū.S05E24.VOSTFR.1080p.x264-FANKAI",
-            "nfo_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.AV1.nfo"
+            "nfo_filename": "[Tenma] Major Henshū 24 - Baseball World Cup - 1080p.MULTISUB.x264.nfo"
           },
           {
             "id": 1786,
             "episode_number": 25,
             "title": "Small Baseball",
-            "aired": "2026-12-05",
-            "original_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.AV1.mkv",
+            "aired": "2026-12-04",
+            "original_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.x264.mkv",
             "formatted_name": "Major Henshū.S05E25.VOSTFR.1080p.x264-FANKAI",
-            "nfo_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.AV1.nfo"
+            "nfo_filename": "[Tenma] Major Henshū 25 - Small Baseball - 1080p.MULTISUB.x264.nfo"
           },
           {
             "id": 1787,
             "episode_number": 26,
             "title": "American Pride",
-            "aired": "2026-12-05",
-            "original_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.AV1.mkv",
+            "aired": "2026-12-04",
+            "original_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.x264.mkv",
             "formatted_name": "Major Henshū.S05E26.VOSTFR.1080p.x264-FANKAI",
-            "nfo_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.AV1.nfo"
+            "nfo_filename": "[Tenma] Major Henshū 26 - American Pride - 1080p.MULTISUB.x264.nfo"
           },
           {
             "id": 1789,
             "episode_number": 27,
             "title": "World cup Final",
-            "aired": "2026-12-05",
-            "original_filename": "[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.AV1.mkv",
+            "aired": "2026-12-04",
+            "original_filename": "[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.x264.mkv",
             "formatted_name": "Major Henshū.S05E27.VOSTFR.1080p.x264-FANKAI",
-            "nfo_filename": "[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.AV1.nfo"
+            "nfo_filename": "[Tenma] Major Henshū 27 - World cup Final - 1080p.MULTISUB.x264.nfo"
           }
         ]
       }
@@ -14399,7 +14399,7 @@
     ]
   },
   "112": {
-    "version": "1796334488.4241972",
+    "version": "1796593835.7638814",
     "seasons": [
       {
         "id": 268,
