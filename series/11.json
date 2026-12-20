@@ -30,16 +30,16 @@
           "title": "Pardonne-moi, monsieur robot !",
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 005.5.mkv",
-          "formatted_name": "Dragon Ball Z Recut.S00E05.VOSTFR.HD.x264-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 005.5.nfo",
+          "formatted_name": "Dragon Ball Z Recut.S00E05.VOSTFR.480p.x264-FANKAI",
+          "nfo_filename": "Dragon Ball Z Recut - 005.5 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
               "infohash": "b8770d78d8e665132536f3631a35c16ab354fbed",
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[5] Extras/Filler Episodes/Dragon Ball Z Recut - 005.5.mkv",
               "file_index": 128,
-              "formatted_name": "Dragon Ball Z Recut.S00E05.VOSTFR.HD.x264-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 005.5.nfo",
+              "formatted_name": "Dragon Ball Z Recut.S00E05.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "Dragon Ball Z Recut - 005.5 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 005.5.mkv"
             }
           ]
@@ -51,7 +51,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 026.5.mkv",
           "formatted_name": "Dragon Ball Z Recut.S00E26.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 026.5.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 026.5 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -59,10 +59,21 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[5] Extras/Filler Episodes/Dragon Ball Z Recut - 026.5.mkv",
               "file_index": 129,
               "formatted_name": "Dragon Ball Z Recut.S00E26.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 026.5.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 026.5 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 026.5.mkv"
             }
           ]
+        },
+        {
+          "id": 1793,
+          "episode_number": 49,
+          "title": "La défaite de Freezer (Alt)",
+          "aired": "",
+          "original_filename": "Dragon Ball Z Recut - 049 Alt.mkv",
+          "formatted_name": "Dragon Ball Z Recut.S00E49.VOSTFR.480p.x264-FANKAI",
+          "nfo_filename": "Dragon Ball Z Recut - 049 Alt [V3][480p-Lite].nfo",
+          "torrents": [],
+          "paths": []
         },
         {
           "id": 1697,
@@ -71,7 +82,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 050.5.mkv",
           "formatted_name": "Dragon Ball Z Recut.S00E50.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 050.5.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 050.5 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -79,7 +90,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[5] Extras/Filler Episodes/Dragon Ball Z Recut - 050.5.mkv",
               "file_index": 130,
               "formatted_name": "Dragon Ball Z Recut.S00E50.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 050.5.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 050.5 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 050.5.mkv"
             }
           ]
@@ -91,7 +102,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 054.5.mkv",
           "formatted_name": "Dragon Ball Z Recut.S00E54.VOSTFR.HD.x264-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 054.5.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 054.5 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -99,7 +110,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[5] Extras/Filler Episodes/Dragon Ball Z Recut - 054.5.mkv",
               "file_index": 131,
               "formatted_name": "Dragon Ball Z Recut.S00E54.VOSTFR.HD.x264-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 054.5.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 054.5 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 054.5.mkv"
             }
           ]
@@ -111,7 +122,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 078.5.mkv",
           "formatted_name": "Dragon Ball Z Recut.S00E78.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 078.5.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 078.5 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -119,7 +130,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[5] Extras/Filler Episodes/Dragon Ball Z Recut - 078.5.mkv",
               "file_index": 132,
               "formatted_name": "Dragon Ball Z Recut.S00E78.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 078.5.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 078.5 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 078.5.mkv"
             }
           ]
@@ -139,7 +150,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 001.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E01.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 001.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 001 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -147,7 +158,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 001.mkv",
               "file_index": 127,
               "formatted_name": "Dragon Ball Z Recut.S01E01.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 001.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 001 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 001.mkv"
             }
           ]
@@ -159,7 +170,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 002.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E02.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 002.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 002 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -167,7 +178,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 002.mkv",
               "file_index": 1,
               "formatted_name": "Dragon Ball Z Recut.S01E02.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 002.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 002 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 002.mkv"
             }
           ]
@@ -179,7 +190,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 003.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E03.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 003.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 003 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -187,7 +198,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 003.mkv",
               "file_index": 2,
               "formatted_name": "Dragon Ball Z Recut.S01E03.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 003.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 003 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 003.mkv"
             }
           ]
@@ -199,7 +210,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 004.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E04.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 004.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 004 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -207,7 +218,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 004.mkv",
               "file_index": 3,
               "formatted_name": "Dragon Ball Z Recut.S01E04.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 004.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 004 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 004.mkv"
             }
           ]
@@ -219,7 +230,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 005.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E05.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 005.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 005 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -227,7 +238,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 005.mkv",
               "file_index": 4,
               "formatted_name": "Dragon Ball Z Recut.S01E05.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 005.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 005 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 005.mkv"
             }
           ]
@@ -239,7 +250,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 006.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E06.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 006.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 006 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -247,7 +258,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 006.mkv",
               "file_index": 5,
               "formatted_name": "Dragon Ball Z Recut.S01E06.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 006.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 006 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 006.mkv"
             }
           ]
@@ -259,7 +270,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 007.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E07.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 007.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 007 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -267,7 +278,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 007.mkv",
               "file_index": 6,
               "formatted_name": "Dragon Ball Z Recut.S01E07.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 007.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 007 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 007.mkv"
             }
           ]
@@ -279,7 +290,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 008.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E08.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 008.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 008 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -287,7 +298,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 008.mkv",
               "file_index": 7,
               "formatted_name": "Dragon Ball Z Recut.S01E08.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 008.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 008 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 008.mkv"
             }
           ]
@@ -299,7 +310,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 009.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E09.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 009.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 009 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -307,7 +318,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 009.mkv",
               "file_index": 8,
               "formatted_name": "Dragon Ball Z Recut.S01E09.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 009.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 009 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 009.mkv"
             }
           ]
@@ -319,7 +330,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 010.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E10.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 010.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 010 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -327,7 +338,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 010.mkv",
               "file_index": 9,
               "formatted_name": "Dragon Ball Z Recut.S01E10.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 010.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 010 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 010.mkv"
             }
           ]
@@ -339,7 +350,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 011.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E11.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 011.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 011 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -347,7 +358,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 011.mkv",
               "file_index": 10,
               "formatted_name": "Dragon Ball Z Recut.S01E11.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 011.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 011 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 011.mkv"
             }
           ]
@@ -359,7 +370,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 012.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E12.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 012.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 012 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -367,7 +378,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 012.mkv",
               "file_index": 11,
               "formatted_name": "Dragon Ball Z Recut.S01E12.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 012.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 012 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 012.mkv"
             }
           ]
@@ -379,7 +390,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 013.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E13.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 013.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 013 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -387,7 +398,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 013.mkv",
               "file_index": 12,
               "formatted_name": "Dragon Ball Z Recut.S01E13.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 013.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 013 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 013.mkv"
             }
           ]
@@ -399,7 +410,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 014.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E14.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 014.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 014 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -407,7 +418,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 014.mkv",
               "file_index": 13,
               "formatted_name": "Dragon Ball Z Recut.S01E14.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 014.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 014 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 014.mkv"
             }
           ]
@@ -419,7 +430,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 015.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E15.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 015.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 015 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -427,7 +438,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[1] Saiyan Arc/Dragon Ball Z Recut - 015.mkv",
               "file_index": 14,
               "formatted_name": "Dragon Ball Z Recut.S01E15.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 015.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 015 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 015.mkv"
             }
           ]
@@ -439,7 +450,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 016.mkv",
           "formatted_name": "Dragon Ball Z Recut.S01E16.VOSTFR.480p.x264-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 016.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 016 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -447,7 +458,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 016.mkv",
               "file_index": 15,
               "formatted_name": "Dragon Ball Z Recut.S01E16.VOSTFR.480p.x264-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 016.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 016 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 016.mkv"
             }
           ]
@@ -467,7 +478,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 017.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E17.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 017.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 017 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -475,7 +486,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 017.mkv",
               "file_index": 16,
               "formatted_name": "Dragon Ball Z Recut.S02E17.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 017.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 017 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 017.mkv"
             }
           ]
@@ -487,7 +498,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 018.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E18.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 018.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 018 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -495,7 +506,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 018.mkv",
               "file_index": 17,
               "formatted_name": "Dragon Ball Z Recut.S02E18.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 018.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 018 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 018.mkv"
             }
           ]
@@ -507,7 +518,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 019.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E19.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 019.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 019 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -515,7 +526,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 019.mkv",
               "file_index": 18,
               "formatted_name": "Dragon Ball Z Recut.S02E19.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 019.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 019 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 019.mkv"
             }
           ]
@@ -527,7 +538,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 020.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E20.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 020.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 020 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -535,7 +546,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 020.mkv",
               "file_index": 19,
               "formatted_name": "Dragon Ball Z Recut.S02E20.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 020.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 020 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 020.mkv"
             }
           ]
@@ -547,7 +558,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 021.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E21.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 021.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 021 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -555,7 +566,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 021.mkv",
               "file_index": 20,
               "formatted_name": "Dragon Ball Z Recut.S02E21.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 021.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 021 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 021.mkv"
             }
           ]
@@ -567,7 +578,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 022.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E22.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 022.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 022 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -575,7 +586,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 022.mkv",
               "file_index": 21,
               "formatted_name": "Dragon Ball Z Recut.S02E22.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 022.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 022 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 022.mkv"
             }
           ]
@@ -587,7 +598,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 023.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E23.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 023.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 023 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -595,7 +606,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 023.mkv",
               "file_index": 22,
               "formatted_name": "Dragon Ball Z Recut.S02E23.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 023.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 023 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 023.mkv"
             }
           ]
@@ -607,7 +618,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 024.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E24.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 024.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 024 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -615,7 +626,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 024.mkv",
               "file_index": 23,
               "formatted_name": "Dragon Ball Z Recut.S02E24.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 024.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 024 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 024.mkv"
             }
           ]
@@ -627,7 +638,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 025.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E25.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 025.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 025 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -635,7 +646,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 025.mkv",
               "file_index": 24,
               "formatted_name": "Dragon Ball Z Recut.S02E25.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 025.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 025 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 025.mkv"
             }
           ]
@@ -647,7 +658,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 026.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E26.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 026.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 026 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -655,7 +666,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 026.mkv",
               "file_index": 25,
               "formatted_name": "Dragon Ball Z Recut.S02E26.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 026.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 026 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 026.mkv"
             }
           ]
@@ -667,7 +678,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 027.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E27.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 027.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 027 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -675,7 +686,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 027.mkv",
               "file_index": 26,
               "formatted_name": "Dragon Ball Z Recut.S02E27.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 027.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 027 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 027.mkv"
             }
           ]
@@ -687,7 +698,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 028.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E28.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 028.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 028 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -695,7 +706,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 028.mkv",
               "file_index": 27,
               "formatted_name": "Dragon Ball Z Recut.S02E28.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 028.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 028 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 028.mkv"
             }
           ]
@@ -707,7 +718,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 029.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E29.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 029.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 029 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -715,7 +726,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 029.mkv",
               "file_index": 28,
               "formatted_name": "Dragon Ball Z Recut.S02E29.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 029.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 029 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 029.mkv"
             }
           ]
@@ -727,7 +738,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 030.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E30.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 030.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 030 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -735,7 +746,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 030.mkv",
               "file_index": 29,
               "formatted_name": "Dragon Ball Z Recut.S02E30.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 030.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 030 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 030.mkv"
             }
           ]
@@ -747,7 +758,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 031.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E31.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 031.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 031 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -755,7 +766,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 031.mkv",
               "file_index": 30,
               "formatted_name": "Dragon Ball Z Recut.S02E31.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 031.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 031 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 031.mkv"
             }
           ]
@@ -767,7 +778,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 032.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E32.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 032.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 032 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -775,7 +786,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 032.mkv",
               "file_index": 31,
               "formatted_name": "Dragon Ball Z Recut.S02E32.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 032.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 032 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 032.mkv"
             }
           ]
@@ -787,7 +798,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 033.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E33.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 033.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 033 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -795,7 +806,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 033.mkv",
               "file_index": 32,
               "formatted_name": "Dragon Ball Z Recut.S02E33.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 033.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 033 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 033.mkv"
             }
           ]
@@ -807,7 +818,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 034.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E34.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 034.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 034 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -815,7 +826,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 034.mkv",
               "file_index": 33,
               "formatted_name": "Dragon Ball Z Recut.S02E34.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 034.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 034 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 034.mkv"
             }
           ]
@@ -827,7 +838,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 035.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E35.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 035.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 035 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -835,7 +846,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 035.mkv",
               "file_index": 34,
               "formatted_name": "Dragon Ball Z Recut.S02E35.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 035.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 035 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 035.mkv"
             }
           ]
@@ -847,7 +858,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 036.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E36.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 036.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 036 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -855,7 +866,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 036.mkv",
               "file_index": 35,
               "formatted_name": "Dragon Ball Z Recut.S02E36.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 036.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 036 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 036.mkv"
             }
           ]
@@ -867,7 +878,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 037.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E37.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 037.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 037 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -875,7 +886,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 037.mkv",
               "file_index": 36,
               "formatted_name": "Dragon Ball Z Recut.S02E37.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 037.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 037 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 037.mkv"
             }
           ]
@@ -887,7 +898,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 038.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E38.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 038.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 038 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -895,7 +906,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 038.mkv",
               "file_index": 37,
               "formatted_name": "Dragon Ball Z Recut.S02E38.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 038.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 038 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 038.mkv"
             }
           ]
@@ -907,7 +918,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 039.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E39.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 039.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 039 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -915,7 +926,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 039.mkv",
               "file_index": 38,
               "formatted_name": "Dragon Ball Z Recut.S02E39.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 039.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 039 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 039.mkv"
             }
           ]
@@ -927,7 +938,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 040.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E40.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 040.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 040 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -935,7 +946,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 040.mkv",
               "file_index": 39,
               "formatted_name": "Dragon Ball Z Recut.S02E40.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 040.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 040 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 040.mkv"
             }
           ]
@@ -947,7 +958,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 041.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E41.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 041.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 041 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -955,7 +966,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 041.mkv",
               "file_index": 40,
               "formatted_name": "Dragon Ball Z Recut.S02E41.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 041.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 041 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 041.mkv"
             }
           ]
@@ -967,7 +978,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 042.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E42.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 042.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 042 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -975,7 +986,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 042.mkv",
               "file_index": 41,
               "formatted_name": "Dragon Ball Z Recut.S02E42.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 042.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 042 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 042.mkv"
             }
           ]
@@ -987,7 +998,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 043.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E43.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 043.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 043 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -995,7 +1006,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 043.mkv",
               "file_index": 42,
               "formatted_name": "Dragon Ball Z Recut.S02E43.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 043.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 043 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 043.mkv"
             }
           ]
@@ -1007,7 +1018,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 044.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E44.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 044.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 044 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1015,7 +1026,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 044.mkv",
               "file_index": 43,
               "formatted_name": "Dragon Ball Z Recut.S02E44.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 044.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 044 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 044.mkv"
             }
           ]
@@ -1027,7 +1038,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 045.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E45.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 045.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 045 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1035,7 +1046,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 045.mkv",
               "file_index": 44,
               "formatted_name": "Dragon Ball Z Recut.S02E45.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 045.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 045 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 045.mkv"
             }
           ]
@@ -1047,7 +1058,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 046.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E46.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 046.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 046 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1055,7 +1066,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 046.mkv",
               "file_index": 45,
               "formatted_name": "Dragon Ball Z Recut.S02E46.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 046.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 046 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 046.mkv"
             }
           ]
@@ -1067,7 +1078,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 047.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E47.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 047.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 047 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1075,7 +1086,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 047.mkv",
               "file_index": 46,
               "formatted_name": "Dragon Ball Z Recut.S02E47.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 047.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 047 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 047.mkv"
             }
           ]
@@ -1087,7 +1098,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 048.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E48.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 048.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 048 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1095,7 +1106,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 048.mkv",
               "file_index": 47,
               "formatted_name": "Dragon Ball Z Recut.S02E48.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 048.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 048 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 048.mkv"
             }
           ]
@@ -1103,19 +1114,19 @@
         {
           "id": 129,
           "episode_number": 49,
-          "title": "Goku vainc Freezer",
-          "aired": "",
+          "title": "La défaite de Freezer",
+          "aired": "2025-09-28",
           "original_filename": "Dragon Ball Z Recut - 049.mkv",
-          "formatted_name": "Dragon Ball Z Recut.S02E49.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 049.nfo",
+          "formatted_name": "Dragon Ball Z Recut.S02E49.VOSTFR.480p.x264-FANKAI",
+          "nfo_filename": "Dragon Ball Z Recut - 049 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
               "infohash": "b8770d78d8e665132536f3631a35c16ab354fbed",
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 049.mkv",
               "file_index": 48,
-              "formatted_name": "Dragon Ball Z Recut.S02E49.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 049.nfo",
+              "formatted_name": "Dragon Ball Z Recut.S02E49.VOSTFR.480p.x264-FANKAI",
+              "nfo_filename": "Dragon Ball Z Recut - 049 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 049.mkv"
             }
           ]
@@ -1127,7 +1138,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 050.mkv",
           "formatted_name": "Dragon Ball Z Recut.S02E50.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 050.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 050 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1135,7 +1146,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[2] Freeza Arc/Dragon Ball Z Recut - 050.mkv",
               "file_index": 49,
               "formatted_name": "Dragon Ball Z Recut.S02E50.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 050.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 050 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 050.mkv"
             }
           ]
@@ -1155,7 +1166,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 051.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E51.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 051.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 051 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1163,7 +1174,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 051.mkv",
               "file_index": 50,
               "formatted_name": "Dragon Ball Z Recut.S03E51.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 051.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 051 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 051.mkv"
             }
           ]
@@ -1175,7 +1186,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 052.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E52.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 052.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 052 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1183,7 +1194,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 052.mkv",
               "file_index": 51,
               "formatted_name": "Dragon Ball Z Recut.S03E52.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 052.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 052 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 052.mkv"
             }
           ]
@@ -1195,7 +1206,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 053.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E53.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 053.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 053 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1203,7 +1214,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 053.mkv",
               "file_index": 52,
               "formatted_name": "Dragon Ball Z Recut.S03E53.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 053.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 053 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 053.mkv"
             }
           ]
@@ -1215,7 +1226,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 054.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E54.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 054.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 054 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1223,7 +1234,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 054.mkv",
               "file_index": 53,
               "formatted_name": "Dragon Ball Z Recut.S03E54.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 054.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 054 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 054.mkv"
             }
           ]
@@ -1235,7 +1246,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 055.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E55.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 055.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 055 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1243,7 +1254,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 055.mkv",
               "file_index": 54,
               "formatted_name": "Dragon Ball Z Recut.S03E55.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 055.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 055 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 055.mkv"
             }
           ]
@@ -1255,7 +1266,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 056.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E56.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 056.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 056 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1263,7 +1274,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 056.mkv",
               "file_index": 55,
               "formatted_name": "Dragon Ball Z Recut.S03E56.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 056.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 056 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 056.mkv"
             }
           ]
@@ -1275,7 +1286,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 057.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E57.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 057.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 057 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1283,7 +1294,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 057.mkv",
               "file_index": 56,
               "formatted_name": "Dragon Ball Z Recut.S03E57.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 057.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 057 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 057.mkv"
             }
           ]
@@ -1295,7 +1306,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 058.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E58.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 058.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 058 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1303,7 +1314,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 058.mkv",
               "file_index": 57,
               "formatted_name": "Dragon Ball Z Recut.S03E58.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 058.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 058 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 058.mkv"
             }
           ]
@@ -1315,7 +1326,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 059.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E59.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 059.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 059 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1323,7 +1334,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 059.mkv",
               "file_index": 58,
               "formatted_name": "Dragon Ball Z Recut.S03E59.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 059.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 059 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 059.mkv"
             }
           ]
@@ -1335,7 +1346,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 060.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E60.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 060.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 060 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1343,7 +1354,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 060.mkv",
               "file_index": 59,
               "formatted_name": "Dragon Ball Z Recut.S03E60.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 060.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 060 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 060.mkv"
             }
           ]
@@ -1355,7 +1366,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 061.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E61.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 061.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 061 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1363,7 +1374,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 061.mkv",
               "file_index": 60,
               "formatted_name": "Dragon Ball Z Recut.S03E61.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 061.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 061 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 061.mkv"
             }
           ]
@@ -1375,7 +1386,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 062.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E62.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 062.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 062 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1383,7 +1394,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 062.mkv",
               "file_index": 61,
               "formatted_name": "Dragon Ball Z Recut.S03E62.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 062.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 062 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 062.mkv"
             }
           ]
@@ -1395,7 +1406,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 063.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E63.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 063.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 063 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1403,7 +1414,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 063.mkv",
               "file_index": 62,
               "formatted_name": "Dragon Ball Z Recut.S03E63.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 063.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 063 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 063.mkv"
             }
           ]
@@ -1415,7 +1426,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 064.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E64.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 064.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 064 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1423,7 +1434,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 064.mkv",
               "file_index": 63,
               "formatted_name": "Dragon Ball Z Recut.S03E64.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 064.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 064 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 064.mkv"
             }
           ]
@@ -1435,7 +1446,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 065.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E65.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 065.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 065 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1443,7 +1454,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 065.mkv",
               "file_index": 64,
               "formatted_name": "Dragon Ball Z Recut.S03E65.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 065.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 065 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 065.mkv"
             }
           ]
@@ -1455,7 +1466,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 066.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E66.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 066.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 066 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1463,7 +1474,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 066.mkv",
               "file_index": 65,
               "formatted_name": "Dragon Ball Z Recut.S03E66.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 066.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 066 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 066.mkv"
             }
           ]
@@ -1475,7 +1486,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 067.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E67.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 067.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 067 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1483,7 +1494,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 067.mkv",
               "file_index": 66,
               "formatted_name": "Dragon Ball Z Recut.S03E67.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 067.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 067 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 067.mkv"
             }
           ]
@@ -1495,7 +1506,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 068.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E68.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 068.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 068 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1503,7 +1514,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 068.mkv",
               "file_index": 67,
               "formatted_name": "Dragon Ball Z Recut.S03E68.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 068.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 068 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 068.mkv"
             }
           ]
@@ -1515,7 +1526,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 069.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E69.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 069.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 069 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1523,7 +1534,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 069.mkv",
               "file_index": 68,
               "formatted_name": "Dragon Ball Z Recut.S03E69.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 069.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 069 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 069.mkv"
             }
           ]
@@ -1535,7 +1546,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 070.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E70.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 070.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 070 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1543,7 +1554,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 070.mkv",
               "file_index": 69,
               "formatted_name": "Dragon Ball Z Recut.S03E70.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 070.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 070 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 070.mkv"
             }
           ]
@@ -1555,7 +1566,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 071.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E71.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 071.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 071 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1563,7 +1574,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 071.mkv",
               "file_index": 70,
               "formatted_name": "Dragon Ball Z Recut.S03E71.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 071.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 071 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 071.mkv"
             }
           ]
@@ -1575,7 +1586,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 072.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E72.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 072.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 072 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1583,7 +1594,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 072.mkv",
               "file_index": 71,
               "formatted_name": "Dragon Ball Z Recut.S03E72.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 072.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 072 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 072.mkv"
             }
           ]
@@ -1595,7 +1606,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 073.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E73.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 073.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 073 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1603,7 +1614,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 073.mkv",
               "file_index": 72,
               "formatted_name": "Dragon Ball Z Recut.S03E73.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 073.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 073 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 073.mkv"
             }
           ]
@@ -1615,7 +1626,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 074.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E74.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 074.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 074 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1623,7 +1634,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 074.mkv",
               "file_index": 73,
               "formatted_name": "Dragon Ball Z Recut.S03E74.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 074.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 074 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 074.mkv"
             }
           ]
@@ -1635,7 +1646,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 075.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E75.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 075.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 075 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1643,7 +1654,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 075.mkv",
               "file_index": 74,
               "formatted_name": "Dragon Ball Z Recut.S03E75.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 075.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 075 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 075.mkv"
             }
           ]
@@ -1655,7 +1666,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 076.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E76.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 076.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 076 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1663,7 +1674,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 076.mkv",
               "file_index": 75,
               "formatted_name": "Dragon Ball Z Recut.S03E76.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 076.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 076 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 076.mkv"
             }
           ]
@@ -1675,7 +1686,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 077.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E77.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 077.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 077 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1683,7 +1694,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 077.mkv",
               "file_index": 76,
               "formatted_name": "Dragon Ball Z Recut.S03E77.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 077.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 077 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 077.mkv"
             }
           ]
@@ -1695,7 +1706,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 078.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E78.VOSTFR.480p.x264-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 078.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 078 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1703,7 +1714,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 078.mkv",
               "file_index": 77,
               "formatted_name": "Dragon Ball Z Recut.S03E78.VOSTFR.480p.x264-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 078.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 078 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 078.mkv"
             }
           ]
@@ -1715,7 +1726,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 079.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E79.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 079.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 079 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1723,7 +1734,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 079.mkv",
               "file_index": 78,
               "formatted_name": "Dragon Ball Z Recut.S03E79.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 079.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 079 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 079.mkv"
             }
           ]
@@ -1735,7 +1746,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 080.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E80.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 080.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 080 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1743,7 +1754,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 080.mkv",
               "file_index": 79,
               "formatted_name": "Dragon Ball Z Recut.S03E80.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 080.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 080 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 080.mkv"
             }
           ]
@@ -1755,7 +1766,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 081.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E81.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 081.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 081 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1763,7 +1774,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 081.mkv",
               "file_index": 80,
               "formatted_name": "Dragon Ball Z Recut.S03E81.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 081.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 081 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 081.mkv"
             }
           ]
@@ -1775,7 +1786,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 082.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E82.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 082.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 082 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1783,7 +1794,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 082.mkv",
               "file_index": 81,
               "formatted_name": "Dragon Ball Z Recut.S03E82.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 082.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 082 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 082.mkv"
             }
           ]
@@ -1795,7 +1806,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 083.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E83.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 083.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 083 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1803,7 +1814,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 083.mkv",
               "file_index": 82,
               "formatted_name": "Dragon Ball Z Recut.S03E83.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 083.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 083 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 083.mkv"
             }
           ]
@@ -1815,7 +1826,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 084.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E84.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 084.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 084 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1823,7 +1834,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 084.mkv",
               "file_index": 83,
               "formatted_name": "Dragon Ball Z Recut.S03E84.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 084.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 084 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 084.mkv"
             }
           ]
@@ -1835,7 +1846,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 085.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E85.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 085.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 085 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1843,7 +1854,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 085.mkv",
               "file_index": 84,
               "formatted_name": "Dragon Ball Z Recut.S03E85.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 085.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 085 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 085.mkv"
             }
           ]
@@ -1855,7 +1866,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 086.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E86.VOSTFR.480p.x264-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 086.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 086 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1863,7 +1874,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 086.mkv",
               "file_index": 85,
               "formatted_name": "Dragon Ball Z Recut.S03E86.VOSTFR.480p.x264-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 086.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 086 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 086.mkv"
             }
           ]
@@ -1875,7 +1886,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 087.mkv",
           "formatted_name": "Dragon Ball Z Recut.S03E87.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 087.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 087 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1883,7 +1894,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[3] Cell Arc/Dragon Ball Z Recut - 087.mkv",
               "file_index": 86,
               "formatted_name": "Dragon Ball Z Recut.S03E87.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 087.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 087 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 087.mkv"
             }
           ]
@@ -1903,7 +1914,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 088.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E88.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 088.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 088 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1911,7 +1922,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 088.mkv",
               "file_index": 87,
               "formatted_name": "Dragon Ball Z Recut.S04E88.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 088.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 088 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 088.mkv"
             }
           ]
@@ -1923,7 +1934,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 089.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E89.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 089.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 089 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1931,7 +1942,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 089.mkv",
               "file_index": 88,
               "formatted_name": "Dragon Ball Z Recut.S04E89.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 089.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 089 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 089.mkv"
             }
           ]
@@ -1943,7 +1954,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 090.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E90.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 090.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 090 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1951,7 +1962,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 090.mkv",
               "file_index": 89,
               "formatted_name": "Dragon Ball Z Recut.S04E90.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 090.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 090 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 090.mkv"
             }
           ]
@@ -1963,7 +1974,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 091.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E91.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 091.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 091 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1971,7 +1982,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 091.mkv",
               "file_index": 90,
               "formatted_name": "Dragon Ball Z Recut.S04E91.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 091.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 091 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 091.mkv"
             }
           ]
@@ -1983,7 +1994,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 092.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E92.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 092.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 092 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -1991,7 +2002,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 092.mkv",
               "file_index": 91,
               "formatted_name": "Dragon Ball Z Recut.S04E92.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 092.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 092 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 092.mkv"
             }
           ]
@@ -2003,7 +2014,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 093.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E93.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 093.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 093 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2011,7 +2022,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 093.mkv",
               "file_index": 92,
               "formatted_name": "Dragon Ball Z Recut.S04E93.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 093.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 093 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 093.mkv"
             }
           ]
@@ -2023,7 +2034,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 094.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E94.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 094.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 094 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2031,7 +2042,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 094.mkv",
               "file_index": 93,
               "formatted_name": "Dragon Ball Z Recut.S04E94.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 094.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 094 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 094.mkv"
             }
           ]
@@ -2043,7 +2054,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 095.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E95.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 095.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 095 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2051,7 +2062,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 095.mkv",
               "file_index": 94,
               "formatted_name": "Dragon Ball Z Recut.S04E95.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 095.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 095 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 095.mkv"
             }
           ]
@@ -2063,7 +2074,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 096.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E96.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 096.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 096 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2071,7 +2082,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 096.mkv",
               "file_index": 95,
               "formatted_name": "Dragon Ball Z Recut.S04E96.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 096.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 096 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 096.mkv"
             }
           ]
@@ -2083,7 +2094,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 097.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E97.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 097.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 097 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2091,7 +2102,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 097.mkv",
               "file_index": 96,
               "formatted_name": "Dragon Ball Z Recut.S04E97.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 097.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 097 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 097.mkv"
             }
           ]
@@ -2103,7 +2114,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 098.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E98.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 098.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 098 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2111,7 +2122,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 098.mkv",
               "file_index": 97,
               "formatted_name": "Dragon Ball Z Recut.S04E98.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 098.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 098 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 098.mkv"
             }
           ]
@@ -2123,7 +2134,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 099.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E99.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 099.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 099 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2131,7 +2142,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 099.mkv",
               "file_index": 98,
               "formatted_name": "Dragon Ball Z Recut.S04E99.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 099.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 099 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 099.mkv"
             }
           ]
@@ -2143,7 +2154,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 100.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E100.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 100.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 100 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2151,7 +2162,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 100.mkv",
               "file_index": 99,
               "formatted_name": "Dragon Ball Z Recut.S04E100.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 100.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 100 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 100.mkv"
             }
           ]
@@ -2163,7 +2174,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 101.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E101.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 101.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 101 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2171,7 +2182,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 101.mkv",
               "file_index": 100,
               "formatted_name": "Dragon Ball Z Recut.S04E101.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 101.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 101 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 101.mkv"
             }
           ]
@@ -2183,7 +2194,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 102.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E102.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 102.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 102 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2191,7 +2202,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 102.mkv",
               "file_index": 101,
               "formatted_name": "Dragon Ball Z Recut.S04E102.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 102.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 102 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 102.mkv"
             }
           ]
@@ -2203,7 +2214,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 103.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E103.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 103.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 103 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2211,7 +2222,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 103.mkv",
               "file_index": 102,
               "formatted_name": "Dragon Ball Z Recut.S04E103.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 103.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 103 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 103.mkv"
             }
           ]
@@ -2223,7 +2234,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 104.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E104.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 104.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 104 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2231,7 +2242,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 104.mkv",
               "file_index": 103,
               "formatted_name": "Dragon Ball Z Recut.S04E104.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 104.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 104 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 104.mkv"
             }
           ]
@@ -2243,7 +2254,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 105.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E105.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 105.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 105 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2251,7 +2262,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 105.mkv",
               "file_index": 104,
               "formatted_name": "Dragon Ball Z Recut.S04E105.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 105.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 105 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 105.mkv"
             }
           ]
@@ -2263,7 +2274,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 106.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E106.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 106.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 106 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2271,7 +2282,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 106.mkv",
               "file_index": 105,
               "formatted_name": "Dragon Ball Z Recut.S04E106.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 106.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 106 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 106.mkv"
             }
           ]
@@ -2283,7 +2294,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 107.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E107.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 107.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 107 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2291,7 +2302,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 107.mkv",
               "file_index": 106,
               "formatted_name": "Dragon Ball Z Recut.S04E107.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 107.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 107 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 107.mkv"
             }
           ]
@@ -2303,7 +2314,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 108.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E108.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 108.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 108 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2311,7 +2322,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 108.mkv",
               "file_index": 107,
               "formatted_name": "Dragon Ball Z Recut.S04E108.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 108.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 108 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 108.mkv"
             }
           ]
@@ -2323,7 +2334,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 109.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E109.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 109.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 109 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2331,7 +2342,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 109.mkv",
               "file_index": 108,
               "formatted_name": "Dragon Ball Z Recut.S04E109.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 109.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 109 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 109.mkv"
             }
           ]
@@ -2343,7 +2354,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 110.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E110.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 110.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 110 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2351,7 +2362,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 110.mkv",
               "file_index": 109,
               "formatted_name": "Dragon Ball Z Recut.S04E110.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 110.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 110 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 110.mkv"
             }
           ]
@@ -2363,7 +2374,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 111.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E111.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 111.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 111 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2371,7 +2382,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 111.mkv",
               "file_index": 110,
               "formatted_name": "Dragon Ball Z Recut.S04E111.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 111.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 111 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 111.mkv"
             }
           ]
@@ -2383,7 +2394,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 112.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E112.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 112.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 112 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2391,7 +2402,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 112.mkv",
               "file_index": 111,
               "formatted_name": "Dragon Ball Z Recut.S04E112.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 112.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 112 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 112.mkv"
             }
           ]
@@ -2403,7 +2414,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 113.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E113.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 113.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 113 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2411,7 +2422,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 113.mkv",
               "file_index": 112,
               "formatted_name": "Dragon Ball Z Recut.S04E113.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 113.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 113 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 113.mkv"
             }
           ]
@@ -2423,7 +2434,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 114.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E114.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 114.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 114 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2431,7 +2442,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 114.mkv",
               "file_index": 113,
               "formatted_name": "Dragon Ball Z Recut.S04E114.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 114.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 114 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 114.mkv"
             }
           ]
@@ -2443,7 +2454,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 115.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E115.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 115.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 115 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2451,7 +2462,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 115.mkv",
               "file_index": 114,
               "formatted_name": "Dragon Ball Z Recut.S04E115.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 115.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 115 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 115.mkv"
             }
           ]
@@ -2463,7 +2474,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 116.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E116.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 116.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 116 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2471,7 +2482,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 116.mkv",
               "file_index": 115,
               "formatted_name": "Dragon Ball Z Recut.S04E116.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 116.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 116 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 116.mkv"
             }
           ]
@@ -2483,7 +2494,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 117.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E117.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 117.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 117 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2491,7 +2502,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 117.mkv",
               "file_index": 116,
               "formatted_name": "Dragon Ball Z Recut.S04E117.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 117.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 117 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 117.mkv"
             }
           ]
@@ -2503,7 +2514,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 118.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E118.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 118.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 118 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2511,7 +2522,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 118.mkv",
               "file_index": 117,
               "formatted_name": "Dragon Ball Z Recut.S04E118.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 118.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 118 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 118.mkv"
             }
           ]
@@ -2523,7 +2534,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 119.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E119.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 119.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 119 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2531,7 +2542,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 119.mkv",
               "file_index": 118,
               "formatted_name": "Dragon Ball Z Recut.S04E119.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 119.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 119 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 119.mkv"
             }
           ]
@@ -2543,7 +2554,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 120.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E120.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 120.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 120 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2551,7 +2562,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 120.mkv",
               "file_index": 119,
               "formatted_name": "Dragon Ball Z Recut.S04E120.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 120.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 120 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 120.mkv"
             }
           ]
@@ -2563,7 +2574,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 121.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E121.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 121.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 121 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2571,7 +2582,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 121.mkv",
               "file_index": 120,
               "formatted_name": "Dragon Ball Z Recut.S04E121.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 121.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 121 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 121.mkv"
             }
           ]
@@ -2583,7 +2594,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 122.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E122.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 122.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 122 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2591,7 +2602,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 122.mkv",
               "file_index": 121,
               "formatted_name": "Dragon Ball Z Recut.S04E122.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 122.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 122 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 122.mkv"
             }
           ]
@@ -2603,7 +2614,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 123.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E123.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 123.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 123 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2611,7 +2622,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 123.mkv",
               "file_index": 122,
               "formatted_name": "Dragon Ball Z Recut.S04E123.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 123.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 123 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 123.mkv"
             }
           ]
@@ -2623,7 +2634,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 124.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E124.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 124.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 124 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2631,7 +2642,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 124.mkv",
               "file_index": 123,
               "formatted_name": "Dragon Ball Z Recut.S04E124.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 124.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 124 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 124.mkv"
             }
           ]
@@ -2643,7 +2654,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 125.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E125.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 125.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 125 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2651,7 +2662,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 125.mkv",
               "file_index": 124,
               "formatted_name": "Dragon Ball Z Recut.S04E125.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 125.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 125 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 125.mkv"
             }
           ]
@@ -2663,7 +2674,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 126.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E126.VOSTFR.480p.x265-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 126.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 126 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2671,7 +2682,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 126.mkv",
               "file_index": 125,
               "formatted_name": "Dragon Ball Z Recut.S04E126.VOSTFR.480p.x265-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 126.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 126 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 126.mkv"
             }
           ]
@@ -2683,7 +2694,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 127.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E127.VOSTFR.480p.x264-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 127.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 127 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2691,7 +2702,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 127.mkv",
               "file_index": 126,
               "formatted_name": "Dragon Ball Z Recut.S04E127.VOSTFR.480p.x264-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 127.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 127 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 127.mkv"
             }
           ]
@@ -2703,7 +2714,7 @@
           "aired": "",
           "original_filename": "Dragon Ball Z Recut - 128.mkv",
           "formatted_name": "Dragon Ball Z Recut.S04E128.VOSTFR.480p.x264-FANKAI",
-          "nfo_filename": "Dragon Ball Z Recut - 128.nfo",
+          "nfo_filename": "Dragon Ball Z Recut - 128 [V3][480p-Lite].nfo",
           "torrents": [],
           "paths": [
             {
@@ -2711,7 +2722,7 @@
               "path": "[Team Kienzan] Dragon Ball Z Recut [x264] [480p]/[4] Boo Arc/Dragon Ball Z Recut - 128.mkv",
               "file_index": 0,
               "formatted_name": "Dragon Ball Z Recut.S04E128.VOSTFR.480p.x264-FANKAI",
-              "nfo_filename": "Dragon Ball Z Recut - 128.nfo",
+              "nfo_filename": "Dragon Ball Z Recut - 128 [V3][480p-Lite].nfo",
               "original_filename": "Dragon Ball Z Recut - 128.mkv"
             }
           ]
