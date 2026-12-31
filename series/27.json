@@ -52,8 +52,30 @@
           "original_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.mkv",
           "formatted_name": "Bleach Yabai.S01E02.MULTI.1080p.x264-FANKAI",
           "nfo_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.nfo",
-          "torrents": [],
+          "torrents": [
+            {
+              "nyaa_id": 2202699,
+              "nyaa_url": "https://nyaa.si/view/2202699",
+              "title": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264",
+              "torrent_name": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
+              "torrent_url": "https://nyaa.si/download/2202699.torrent",
+              "magnet": "magnet:?xt=urn:btih:425e7c95a4265331e2adfc1bb1b9d8839796bf3c&dn=%5Bkadero_san%5D%20Bleach%20Yaba%C3%AF%20-%2031%20-%20Everything%20But%20The%20Rain%20-%201080p.MULTI.x264&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+              "infohash": "425e7c95a4265331e2adfc1bb1b9d8839796bf3c",
+              "size": "2.2 GiB",
+              "pub_date": "2026-12-31 10:29",
+              "seeders": 0,
+              "fankai": true
+            }
+          ],
           "paths": [
+            {
+              "infohash": "425e7c95a4265331e2adfc1bb1b9d8839796bf3c",
+              "path": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Bleach Yabai.S01E02.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.nfo",
+              "original_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.mkv"
+            },
             {
               "infohash": "c4ebdf756962ff1e56ace0106d3161bee1a45ab7",
               "path": "Saga 01 - Shinigami remplaçant/[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.mkv",
@@ -638,11 +660,54 @@
           "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv",
           "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
           "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
-          "torrents": [],
+          "torrents": [
+            {
+              "nyaa_id": 2202697,
+              "nyaa_url": "https://nyaa.si/view/2202697",
+              "title": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264",
+              "torrent_name": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.mkv",
+              "torrent_url": "https://nyaa.si/download/2202697.torrent",
+              "magnet": "magnet:?xt=urn:btih:58f7eafc73aa9c9b3544ea5d38f8558ea3004088&dn=%5Bkadero_san%5D%20Bleach%20Yabai%20-%2029%20-%20The%20Blood%20Warfare%20-%201080p.MULTI.x264&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+              "infohash": "58f7eafc73aa9c9b3544ea5d38f8558ea3004088",
+              "size": "4.9 GiB",
+              "pub_date": "2026-12-31 10:28",
+              "seeders": 0,
+              "fankai": true
+            },
+            {
+              "nyaa_id": 2202698,
+              "nyaa_url": "https://nyaa.si/view/2202698",
+              "title": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264",
+              "torrent_name": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.mkv",
+              "torrent_url": "https://nyaa.si/download/2202698.torrent",
+              "magnet": "magnet:?xt=urn:btih:e3a266faf785d9c464c300edeb925d7a637f8935&dn=%5Bkadero_san%5D%20Bleach%20Yabai%20-%2030%20-%20The%20Battle%20-%201080p.MULTI.x264&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+              "infohash": "e3a266faf785d9c464c300edeb925d7a637f8935",
+              "size": "1.7 GiB",
+              "pub_date": "2026-12-31 10:29",
+              "seeders": 0,
+              "fankai": true
+            }
+          ],
           "paths": [
             {
               "infohash": "492adeb5fd6354e812c0949c635bb20d00952571",
               "path": "Saga 04 - Fullbring/[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
+              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
+            },
+            {
+              "infohash": "58f7eafc73aa9c9b3544ea5d38f8558ea3004088",
+              "path": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
+              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
+            },
+            {
+              "infohash": "e3a266faf785d9c464c300edeb925d7a637f8935",
+              "path": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.mkv",
               "file_index": 0,
               "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
               "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
