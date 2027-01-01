@@ -100,98 +100,6 @@
       "23ebdc911bdab8637df13da53a4345e2026f980c"
     ]
   },
-  "4": {
-    "version": "1789477203.319958",
-    "seasons": [
-      {
-        "id": 288,
-        "season_number": 0,
-        "title": "Films Officiels",
-        "episodes": [
-          {
-            "id": 1727,
-            "episode_number": 1,
-            "title": "La Légende de la pomme d'or",
-            "aired": "1987-07-18",
-            "original_filename": "Saint Seiya - S00E01 (Éris La Légende de la pomme d'or).mkv",
-            "formatted_name": "Saint Seiya Kaï.S00E01.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya - S00E01 (Éris La Légende de la pomme d'or).nfo"
-          },
-          {
-            "id": 1730,
-            "episode_number": 2,
-            "title": "La Guerre des dieux",
-            "aired": "1988-03-12",
-            "original_filename": "Saint Seiya - S00E02 (La Guerre des dieux).mkv",
-            "formatted_name": "Saint Seiya Kaï.S00E02.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya - S00E02 (La Guerre des dieux).nfo"
-          },
-          {
-            "id": 1731,
-            "episode_number": 3,
-            "title": "Les Guerriers d'Abel",
-            "aired": "1988-07-23",
-            "original_filename": "Saint Seiya - S00E03 (Les Guerriers d'Abel).mkv",
-            "formatted_name": "Saint Seiya Kaï.S00E03.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya - S00E03 (Les Guerriers d'Abel).nfo"
-          },
-          {
-            "id": 1729,
-            "episode_number": 4,
-            "title": "Le Dieu des Enfers",
-            "aired": "1989-03-18",
-            "original_filename": "Saint Seiya - S00E04 (Lucifer  Le Dieu des Enfers).mkv",
-            "formatted_name": "Saint Seiya Kaï.S00E04.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya - S00E04 (Lucifer  Le Dieu des Enfers).nfo"
-          },
-          {
-            "id": 1728,
-            "episode_number": 5,
-            "title": "Chapitre du Monde Céleste : Ouverture",
-            "aired": "2004-02-14",
-            "original_filename": "Saint Seiya - S00E05 (Chapitre du Monde Céleste  Ouverture).mkv",
-            "formatted_name": "Saint Seiya Kaï.S00E05.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya - S00E05 (Chapitre du Monde Céleste  Ouverture).nfo"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "season_number": 1,
-        "title": "Saison 1",
-        "episodes": [
-          {
-            "id": 18,
-            "episode_number": 1,
-            "title": "Pégase",
-            "aired": "2023-03-13",
-            "original_filename": "Saint Seiya Kaï - 01 - Pégase.mkv",
-            "formatted_name": "Saint Seiya Kaï.S01E01.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya Kaï - 01 - Pégase.nfo"
-          },
-          {
-            "id": 16,
-            "episode_number": 2,
-            "title": "L'ombre du Phénix",
-            "aired": "2023-09-28",
-            "original_filename": "Saint Seiya Kaï - 02 - L'ombre du Phénix.mkv",
-            "formatted_name": "Saint Seiya Kaï.S01E02.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya Kaï - 02 - L'ombre du Phénix.nfo"
-          },
-          {
-            "id": 17,
-            "episode_number": 3,
-            "title": "Ikki et les Chevaliers Noirs",
-            "aired": "2024-01-05",
-            "original_filename": "Saint Seiya Kaï - 03 - Ikki et les Chevaliers Noirs.mkv",
-            "formatted_name": "Saint Seiya Kaï.S01E03.VOSTFR.480p.x264-FANKAI",
-            "nfo_filename": "Saint Seiya Kaï - 03 - Ikki et les Chevaliers Noirs.nfo"
-          }
-        ]
-      }
-    ],
-    "infohashes": []
-  },
   "6": {
     "version": "1790719203.0022027",
     "seasons": [
@@ -566,7 +474,7 @@
     ]
   },
   "8": {
-    "version": "1796650596.4656563",
+    "version": "1798837581.158239",
     "seasons": [
       {
         "id": 211,
@@ -2891,7 +2799,7 @@
     ]
   },
   "16": {
-    "version": "1789326005.852278",
+    "version": "1798837582.6472573",
     "seasons": [
       {
         "id": 29,
@@ -4102,7 +4010,7 @@
     ]
   },
   "27": {
-    "version": "1798820338.7542863",
+    "version": "1798838963.7136922",
     "seasons": [
       {
         "id": 298,
@@ -4473,7 +4381,7 @@
     ]
   },
   "28": {
-    "version": "1774045805.6023564",
+    "version": "1798837582.1869345",
     "seasons": [
       {
         "id": 55,
@@ -6140,7 +6048,7 @@
     ]
   },
   "46": {
-    "version": "1772811604.5954146",
+    "version": "1798837582.4287748",
     "seasons": [
       {
         "id": 89,
@@ -8483,7 +8391,7 @@
     ]
   },
   "58": {
-    "version": "1774045805.5823545",
+    "version": "1798837582.0724843",
     "seasons": [
       {
         "id": 130,
@@ -10414,7 +10322,7 @@
     ]
   },
   "68": {
-    "version": "1774045805.6383595",
+    "version": "1798837582.4154754",
     "seasons": [
       {
         "id": 164,
@@ -10735,7 +10643,7 @@
     ]
   },
   "74": {
-    "version": "1790719203.0102026",
+    "version": "1798837582.710065",
     "seasons": [
       {
         "id": 181,
@@ -10844,7 +10752,7 @@
             "aired": "2026-03-08",
             "original_filename": "[Triggerforce]Tokyo Revengers Henshu 10 - Stick Together.mkv",
             "formatted_name": "Tokyo Revengers Henshū.S03E10.MULTI.1080p.x264-FANKAI",
-            "nfo_filename": "[Triggerforce] Tokyo Revengers Henshu 10 - Stick Together.1080p.MULTI.x264-thumb.nfo"
+            "nfo_filename": "[Triggerforce] Tokyo Revengers Henshu 10 - Stick Together.1080p.MULTI.x264.nfo"
           },
           {
             "id": 1125,
@@ -11459,7 +11367,7 @@
     ]
   },
   "82": {
-    "version": "1790262613.4837363",
+    "version": "1798837581.801055",
     "seasons": [
       {
         "id": 198,
@@ -12464,7 +12372,7 @@
     ]
   },
   "91": {
-    "version": "1774045805.454343",
+    "version": "1798837581.1384683",
     "seasons": [
       {
         "id": 221,
@@ -12522,7 +12430,7 @@
     "infohashes": []
   },
   "93": {
-    "version": "1790719202.990203",
+    "version": "1798837581.2314925",
     "seasons": [
       {
         "id": 223,
@@ -12560,7 +12468,7 @@
             "id": 1350,
             "episode_number": 4,
             "title": "Cursed House (Pt.1)",
-            "aired": "",
+            "aired": "2026-07-21",
             "original_filename": "[Shalouf] Dandadan Henshū 04 - Cursed House Pt.1 - 1080p.MULTI.x264.mkv",
             "formatted_name": "Dandadan Henshū.S01E04.MULTI.1080p.x264-FANKAI",
             "nfo_filename": "[Shalouf] Dandadan Henshū 04 - Cursed House Pt.1 - 1080p.MULTI.x264.nfo"
@@ -15126,6 +15034,98 @@
             "original_filename": "[Brazh] Re ZERO Henshū 25 - Je sollicite ta volonté - 1080p.MULTI.x264.mkv",
             "formatted_name": "Re Zero Henshū.S06E25.VOSTFR.480p.x264-FANKAI",
             "nfo_filename": "[Brazh] Re ZERO Henshū 25 - Je sollicite ta volonté - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      }
+    ],
+    "infohashes": []
+  },
+  "118": {
+    "version": "1798837582.5458696",
+    "seasons": [
+      {
+        "id": 301,
+        "season_number": 0,
+        "title": "Films Officiels",
+        "episodes": [
+          {
+            "id": 1804,
+            "episode_number": 1,
+            "title": "La Légende de la pomme d'or",
+            "aired": "1987-07-18",
+            "original_filename": "Saint Seiya - S00E01 (Éris La Légende de la pomme d'or).mkv",
+            "formatted_name": "Saint Seiya Kaï.S00E01.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya - S00E01 (Éris La Légende de la pomme d'or).nfo"
+          },
+          {
+            "id": 1807,
+            "episode_number": 2,
+            "title": "La Guerre des dieux",
+            "aired": "1988-03-12",
+            "original_filename": "Saint Seiya - S00E02 (La Guerre des dieux).mkv",
+            "formatted_name": "Saint Seiya Kaï.S00E02.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya - S00E02 (La Guerre des dieux).nfo"
+          },
+          {
+            "id": 1808,
+            "episode_number": 3,
+            "title": "Les Guerriers d'Abel",
+            "aired": "1988-07-23",
+            "original_filename": "Saint Seiya - S00E03 (Les Guerriers d'Abel).mkv",
+            "formatted_name": "Saint Seiya Kaï.S00E03.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya - S00E03 (Les Guerriers d'Abel).nfo"
+          },
+          {
+            "id": 1806,
+            "episode_number": 4,
+            "title": "Le Dieu des Enfers",
+            "aired": "1989-03-18",
+            "original_filename": "Saint Seiya - S00E04 (Lucifer  Le Dieu des Enfers).mkv",
+            "formatted_name": "Saint Seiya Kaï.S00E04.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya - S00E04 (Lucifer  Le Dieu des Enfers).nfo"
+          },
+          {
+            "id": 1805,
+            "episode_number": 5,
+            "title": "Chapitre du Monde Céleste : Ouverture",
+            "aired": "2004-02-14",
+            "original_filename": "Saint Seiya - S00E05 (Chapitre du Monde Céleste  Ouverture).mkv",
+            "formatted_name": "Saint Seiya Kaï.S00E05.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya - S00E05 (Chapitre du Monde Céleste  Ouverture).nfo"
+          }
+        ]
+      },
+      {
+        "id": 300,
+        "season_number": 1,
+        "title": "Saison 1",
+        "episodes": [
+          {
+            "id": 1803,
+            "episode_number": 1,
+            "title": "Pégase",
+            "aired": "2023-03-13",
+            "original_filename": "Saint Seiya Kaï - 01 - Pégase.mkv",
+            "formatted_name": "Saint Seiya Kaï.S01E01.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya Kaï - 01 - Pégase.nfo"
+          },
+          {
+            "id": 1801,
+            "episode_number": 2,
+            "title": "L'ombre du Phénix",
+            "aired": "2023-09-28",
+            "original_filename": "Saint Seiya Kaï - 02 - L'ombre du Phénix.mkv",
+            "formatted_name": "Saint Seiya Kaï.S01E02.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya Kaï - 02 - L'ombre du Phénix.nfo"
+          },
+          {
+            "id": 1802,
+            "episode_number": 3,
+            "title": "Ikki et les Chevaliers Noirs",
+            "aired": "2024-01-05",
+            "original_filename": "Saint Seiya Kaï - 03 - Ikki et les Chevaliers Noirs.mkv",
+            "formatted_name": "Saint Seiya Kaï.S01E03.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Saint Seiya Kaï - 03 - Ikki et les Chevaliers Noirs.nfo"
           }
         ]
       }

@@ -3,10 +3,6 @@
     "title": "Black Lagoon Henshū",
     "version": "1790719202.986203"
   },
-  "4": {
-    "title": "Saint Seiya Kaï",
-    "version": "1789477203.319958"
-  },
   "6": {
     "title": "My Hero Academia Henshū",
     "version": "1790719203.0022027"
@@ -17,7 +13,7 @@
   },
   "8": {
     "title": "Boruto Kaï",
-    "version": "1796650596.4656563"
+    "version": "1798837581.158239"
   },
   "10": {
     "title": "Gintama Kaï",
@@ -45,7 +41,7 @@
   },
   "16": {
     "title": "Street Fighter II V Fan-Cut",
-    "version": "1789326005.852278"
+    "version": "1798837582.6472573"
   },
   "17": {
     "title": "Wind Breaker Henshū",
@@ -89,11 +85,11 @@
   },
   "27": {
     "title": "Bleach Yabai",
-    "version": "1798820338.7542863"
+    "version": "1798838963.7136922"
   },
   "28": {
     "title": "Neon Genesis Evangelion Fan-Cut",
-    "version": "1774045805.6023564"
+    "version": "1798837582.1869345"
   },
   "29": {
     "title": "Dragon Ball Z Yabai",
@@ -145,7 +141,7 @@
   },
   "46": {
     "title": "Parasyte - the maxim Henshū",
-    "version": "1772811604.5954146"
+    "version": "1798837582.4287748"
   },
   "48": {
     "title": "Monster Henshū",
@@ -173,7 +169,7 @@
   },
   "58": {
     "title": "Mirai Nikki Henshū",
-    "version": "1774045805.5823545"
+    "version": "1798837582.0724843"
   },
   "60": {
     "title": "Dragon Ball Super Kaï",
@@ -197,7 +193,7 @@
   },
   "68": {
     "title": "Oshi no Ko Henshū",
-    "version": "1774045805.6383595"
+    "version": "1798837582.4154754"
   },
   "71": {
     "title": "Hunter x Hunter Kaï (2011)",
@@ -205,7 +201,7 @@
   },
   "74": {
     "title": "Tokyo Revengers Henshū",
-    "version": "1790719203.0102026"
+    "version": "1798837582.710065"
   },
   "76": {
     "title": "Frieren Henshū",
@@ -233,7 +229,7 @@
   },
   "82": {
     "title": "Hunter x Hunter Kaï (1999)",
-    "version": "1790262613.4837363"
+    "version": "1798837581.801055"
   },
   "83": {
     "title": "Dragon Ball Yabai",
@@ -261,11 +257,11 @@
   },
   "91": {
     "title": "Blue Lock Henshū",
-    "version": "1774045805.454343"
+    "version": "1798837581.1384683"
   },
   "93": {
     "title": "Dandadan Henshū",
-    "version": "1790719202.990203"
+    "version": "1798837581.2314925"
   },
   "94": {
     "title": "Solo Leveling Henshū",
@@ -342,5 +338,9 @@
   "117": {
     "title": "Re Zero Henshū",
     "version": "1796432407.9173791"
+  },
+  "118": {
+    "title": "Saint Seiya Kaï",
+    "version": "1798837582.5458696"
   }
 }
