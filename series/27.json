@@ -27,7 +27,7 @@
           "title": "The Diamond Dust Rebellion",
           "aired": "2007-12-22",
           "original_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.mkv",
-          "formatted_name": "Bleach Yabai.S00E02.VOSTFR.HD.x264-FANKAI",
+          "formatted_name": "Bleach Yabai.S00E02.VOSTFR.480p.x264-FANKAI",
           "nfo_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.nfo",
           "torrents": [],
           "paths": []
@@ -690,6 +690,34 @@
           "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv",
           "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
           "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
+          "torrents": [],
+          "paths": [
+            {
+              "infohash": "492adeb5fd6354e812c0949c635bb20d00952571",
+              "path": "Saga 04 - Fullbring/[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
+              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "season_number": 5,
+      "title": "Thousand-Year Blood War",
+      "torrents": [],
+      "episodes": [
+        {
+          "id": 1800,
+          "episode_number": 29,
+          "title": "The Blood Warfare",
+          "aired": "2026-12-31",
+          "original_filename": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.mkv",
+          "formatted_name": "Bleach Yabai.S05E29.MULTI.1080p.x264-FANKAI",
+          "nfo_filename": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.nfo",
           "torrents": [
             {
               "nyaa_id": 2202697,
@@ -703,7 +731,28 @@
               "pub_date": "2026-12-31 10:28",
               "seeders": 0,
               "fankai": true
-            },
+            }
+          ],
+          "paths": [
+            {
+              "infohash": "58f7eafc73aa9c9b3544ea5d38f8558ea3004088",
+              "path": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Bleach Yabai.S05E29.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.nfo",
+              "original_filename": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.mkv"
+            }
+          ]
+        },
+        {
+          "id": 1799,
+          "episode_number": 30,
+          "title": "The Battle",
+          "aired": "2026-12-31",
+          "original_filename": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.mkv",
+          "formatted_name": "Bleach Yabai.S05E30.MULTI.1080p.x264-FANKAI",
+          "nfo_filename": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.nfo",
+          "torrents": [
             {
               "nyaa_id": 2202698,
               "nyaa_url": "https://nyaa.si/view/2202698",
@@ -716,7 +765,28 @@
               "pub_date": "2026-12-31 10:29",
               "seeders": 0,
               "fankai": true
-            },
+            }
+          ],
+          "paths": [
+            {
+              "infohash": "e3a266faf785d9c464c300edeb925d7a637f8935",
+              "path": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Bleach Yabai.S05E30.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.nfo",
+              "original_filename": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.mkv"
+            }
+          ]
+        },
+        {
+          "id": 1798,
+          "episode_number": 31,
+          "title": "Everything But The Rain",
+          "aired": "2026-12-31",
+          "original_filename": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
+          "formatted_name": "Bleach Yabai.S05E31.MULTI.1080p.x264-FANKAI",
+          "nfo_filename": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.nfo",
+          "torrents": [
             {
               "nyaa_id": 2202699,
               "nyaa_url": "https://nyaa.si/view/2202699",
@@ -736,33 +806,9 @@
               "infohash": "425e7c95a4265331e2adfc1bb1b9d8839796bf3c",
               "path": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
               "file_index": 0,
-              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
-              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
-              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
-            },
-            {
-              "infohash": "492adeb5fd6354e812c0949c635bb20d00952571",
-              "path": "Saga 04 - Fullbring/[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv",
-              "file_index": 0,
-              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
-              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
-              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
-            },
-            {
-              "infohash": "58f7eafc73aa9c9b3544ea5d38f8558ea3004088",
-              "path": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.mkv",
-              "file_index": 0,
-              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
-              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
-              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
-            },
-            {
-              "infohash": "e3a266faf785d9c464c300edeb925d7a637f8935",
-              "path": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.mkv",
-              "file_index": 0,
-              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
-              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
-              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
+              "formatted_name": "Bleach Yabai.S05E31.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.nfo",
+              "original_filename": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv"
             }
           ]
         }

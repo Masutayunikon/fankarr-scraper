@@ -3499,7 +3499,7 @@
     ]
   },
   "21": {
-    "version": "1790719203.0022027",
+    "version": "1798813384.2974262",
     "seasons": [
       {
         "id": 40,
@@ -4102,7 +4102,7 @@
     ]
   },
   "27": {
-    "version": "1798758100.8791716",
+    "version": "1798820338.7542863",
     "seasons": [
       {
         "id": 298,
@@ -4124,7 +4124,7 @@
             "title": "The Diamond Dust Rebellion",
             "aired": "2007-12-22",
             "original_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.mkv",
-            "formatted_name": "Bleach Yabai.S00E02.VOSTFR.HD.x264-FANKAI",
+            "formatted_name": "Bleach Yabai.S00E02.VOSTFR.480p.x264-FANKAI",
             "nfo_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.nfo"
           },
           {
@@ -4424,6 +4424,40 @@
             "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv",
             "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
             "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo"
+          }
+        ]
+      },
+      {
+        "id": 299,
+        "season_number": 5,
+        "title": "Thousand-Year Blood War",
+        "episodes": [
+          {
+            "id": 1800,
+            "episode_number": 29,
+            "title": "The Blood Warfare",
+            "aired": "2026-12-31",
+            "original_filename": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Bleach Yabai.S05E29.MULTI.1080p.x264-FANKAI",
+            "nfo_filename": "[kadero_san] Bleach Yabai - 29 - The Blood Warfare - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1799,
+            "episode_number": 30,
+            "title": "The Battle",
+            "aired": "2026-12-31",
+            "original_filename": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Bleach Yabai.S05E30.MULTI.1080p.x264-FANKAI",
+            "nfo_filename": "[kadero_san] Bleach Yabai - 30 - The Battle - 1080p.MULTI.x264.nfo"
+          },
+          {
+            "id": 1798,
+            "episode_number": 31,
+            "title": "Everything But The Rain",
+            "aired": "2026-12-31",
+            "original_filename": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
+            "formatted_name": "Bleach Yabai.S05E31.MULTI.1080p.x264-FANKAI",
+            "nfo_filename": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.nfo"
           }
         ]
       }
@@ -10843,7 +10877,7 @@
     ]
   },
   "76": {
-    "version": "1790719202.9942029",
+    "version": "1798813383.9765866",
     "seasons": [
       {
         "id": 186,
@@ -10880,7 +10914,7 @@
           {
             "id": 1160,
             "episode_number": 4,
-            "title": "Travels to Ã„uÃŸerst",
+            "title": "Travels to Äußerst",
             "aired": "2024-09-28",
             "original_filename": "[Shalouf] Frieren Henshu 04 - Travels to Žuáerst 1080p.x264 [Multi Sub].mkv",
             "formatted_name": "Frieren Henshū.S01E04.MULTI.1080p.x264-FANKAI",
@@ -10999,7 +11033,7 @@
     ]
   },
   "78": {
-    "version": "1790719202.9942029",
+    "version": "1798817868.7371926",
     "seasons": [
       {
         "id": 191,
