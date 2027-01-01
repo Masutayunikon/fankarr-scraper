@@ -5,6 +5,58 @@
   "torrents": [],
   "seasons": [
     {
+      "id": 298,
+      "season_number": 0,
+      "title": "Films Officiels",
+      "torrents": [],
+      "episodes": [
+        {
+          "id": 1795,
+          "episode_number": 1,
+          "title": "Memories of Nobody",
+          "aired": "2006-12-16",
+          "original_filename": "Bleach Yabaï - S00E01 - Memories of Nobody.mkv",
+          "formatted_name": "Bleach Yabai.S00E01.VOSTFR.480p.x264-FANKAI",
+          "nfo_filename": "Bleach Yabaï - S00E01 - Memories of Nobody.nfo",
+          "torrents": [],
+          "paths": []
+        },
+        {
+          "id": 1796,
+          "episode_number": 2,
+          "title": "The Diamond Dust Rebellion",
+          "aired": "2007-12-22",
+          "original_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.mkv",
+          "formatted_name": "Bleach Yabai.S00E02.VOSTFR.HD.x264-FANKAI",
+          "nfo_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.nfo",
+          "torrents": [],
+          "paths": []
+        },
+        {
+          "id": 1797,
+          "episode_number": 3,
+          "title": "Fade to Black",
+          "aired": "2008-12-13",
+          "original_filename": "Bleach Yabaï - S00E03 - Fade to Black.mkv",
+          "formatted_name": "Bleach Yabai.S00E03.VOSTFR.480p.x264-FANKAI",
+          "nfo_filename": "Bleach Yabaï - S00E03 - Fade to Black.nfo",
+          "torrents": [],
+          "paths": []
+        },
+        {
+          "id": 1794,
+          "episode_number": 4,
+          "title": "Hellverse",
+          "aired": "2010-12-04",
+          "original_filename": "Bleach Yabaï - S00E04 - Hellverse.mkv",
+          "formatted_name": "Bleach Yabai.S00E04.VOSTFR.480p.x264-FANKAI",
+          "nfo_filename": "Bleach Yabaï - S00E04 - Hellverse.nfo",
+          "torrents": [],
+          "paths": []
+        }
+      ]
+    },
+    {
       "id": 54,
       "season_number": 1,
       "title": "Shinigami remplaçant",
@@ -52,30 +104,8 @@
           "original_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.mkv",
           "formatted_name": "Bleach Yabai.S01E02.MULTI.1080p.x264-FANKAI",
           "nfo_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.nfo",
-          "torrents": [
-            {
-              "nyaa_id": 2202699,
-              "nyaa_url": "https://nyaa.si/view/2202699",
-              "title": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264",
-              "torrent_name": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
-              "torrent_url": "https://nyaa.si/download/2202699.torrent",
-              "magnet": "magnet:?xt=urn:btih:425e7c95a4265331e2adfc1bb1b9d8839796bf3c&dn=%5Bkadero_san%5D%20Bleach%20Yaba%C3%AF%20-%2031%20-%20Everything%20But%20The%20Rain%20-%201080p.MULTI.x264&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-              "infohash": "425e7c95a4265331e2adfc1bb1b9d8839796bf3c",
-              "size": "2.2 GiB",
-              "pub_date": "2026-12-31 10:29",
-              "seeders": 0,
-              "fankai": true
-            }
-          ],
+          "torrents": [],
           "paths": [
-            {
-              "infohash": "425e7c95a4265331e2adfc1bb1b9d8839796bf3c",
-              "path": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
-              "file_index": 0,
-              "formatted_name": "Bleach Yabai.S01E02.MULTI.1080p.x264-FANKAI",
-              "nfo_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.nfo",
-              "original_filename": "[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.mkv"
-            },
             {
               "infohash": "c4ebdf756962ff1e56ace0106d3161bee1a45ab7",
               "path": "Saga 01 - Shinigami remplaçant/[Johker] Bleach Yabaï - 02 - Memories in the rain - 1080p.MULTI.x264.mkv",
@@ -686,9 +716,30 @@
               "pub_date": "2026-12-31 10:29",
               "seeders": 0,
               "fankai": true
+            },
+            {
+              "nyaa_id": 2202699,
+              "nyaa_url": "https://nyaa.si/view/2202699",
+              "title": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264",
+              "torrent_name": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
+              "torrent_url": "https://nyaa.si/download/2202699.torrent",
+              "magnet": "magnet:?xt=urn:btih:425e7c95a4265331e2adfc1bb1b9d8839796bf3c&dn=%5Bkadero_san%5D%20Bleach%20Yaba%C3%AF%20-%2031%20-%20Everything%20But%20The%20Rain%20-%201080p.MULTI.x264&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+              "infohash": "425e7c95a4265331e2adfc1bb1b9d8839796bf3c",
+              "size": "2.2 GiB",
+              "pub_date": "2026-12-31 10:29",
+              "seeders": 0,
+              "fankai": true
             }
           ],
           "paths": [
+            {
+              "infohash": "425e7c95a4265331e2adfc1bb1b9d8839796bf3c",
+              "path": "[kadero_san] Bleach Yabaï - 31 - Everything But The Rain - 1080p.MULTI.x264.mkv",
+              "file_index": 0,
+              "formatted_name": "Bleach Yabai.S04E28.MULTI.1080p.x264-FANKAI",
+              "nfo_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.nfo",
+              "original_filename": "[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv"
+            },
             {
               "infohash": "492adeb5fd6354e812c0949c635bb20d00952571",
               "path": "Saga 04 - Fullbring/[Johker] Bleach Yabaï - 28 - The Lost Agent - 1080p.MULTI.x264.mkv",

@@ -4102,8 +4102,51 @@
     ]
   },
   "27": {
-    "version": "1798731070.6061819",
+    "version": "1798758100.8791716",
     "seasons": [
+      {
+        "id": 298,
+        "season_number": 0,
+        "title": "Films Officiels",
+        "episodes": [
+          {
+            "id": 1795,
+            "episode_number": 1,
+            "title": "Memories of Nobody",
+            "aired": "2006-12-16",
+            "original_filename": "Bleach Yabaï - S00E01 - Memories of Nobody.mkv",
+            "formatted_name": "Bleach Yabai.S00E01.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Bleach Yabaï - S00E01 - Memories of Nobody.nfo"
+          },
+          {
+            "id": 1796,
+            "episode_number": 2,
+            "title": "The Diamond Dust Rebellion",
+            "aired": "2007-12-22",
+            "original_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.mkv",
+            "formatted_name": "Bleach Yabai.S00E02.VOSTFR.HD.x264-FANKAI",
+            "nfo_filename": "Bleach Yabaï - S00E02 - The Diamond Dust Rebellion.nfo"
+          },
+          {
+            "id": 1797,
+            "episode_number": 3,
+            "title": "Fade to Black",
+            "aired": "2008-12-13",
+            "original_filename": "Bleach Yabaï - S00E03 - Fade to Black.mkv",
+            "formatted_name": "Bleach Yabai.S00E03.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Bleach Yabaï - S00E03 - Fade to Black.nfo"
+          },
+          {
+            "id": 1794,
+            "episode_number": 4,
+            "title": "Hellverse",
+            "aired": "2010-12-04",
+            "original_filename": "Bleach Yabaï - S00E04 - Hellverse.mkv",
+            "formatted_name": "Bleach Yabai.S00E04.VOSTFR.480p.x264-FANKAI",
+            "nfo_filename": "Bleach Yabaï - S00E04 - Hellverse.nfo"
+          }
+        ]
+      },
       {
         "id": 54,
         "season_number": 1,
